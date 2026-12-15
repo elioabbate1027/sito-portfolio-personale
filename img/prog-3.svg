@@ -7,6 +7,6 @@
   <circle cx="140" cy="240" r="28" fill="#0f3d4c" fill-opacity="0.18"/>
   <rect x="190" y="220" width="260" height="14" rx="7" fill="#0f3d4c" fill-opacity="0.22"/>
   <rect x="190" y="246" width="180" height="12" rx="6" fill="#1b6278" fill-opacity="0.22"/>
-  <text x="400" y="376" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="600" fill="#0f3d4c">Pipeline Backup &amp; Automazioni</text>
+  <text x="400" y="376" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="600" fill="#0f3d4c">Pipeline Backup &amp; Verifiche</text>
   <text x="400" y="410" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="2" fill="#1b6278">AUTOMAZIONE · PROGETTO DEMO</text>
 </svg>
