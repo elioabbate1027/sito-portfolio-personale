@@ -1,0 +1,29 @@
+# Portfolio Personale (AI-Ready Starter)
+
+Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **portfolio personali** (developer, sistemisti IT, designer, freelance) — pronto per essere personalizzato a mano oppure **direttamente da un'AI** (Claude, ChatGPT, Antigravity, Cursor).
+
+- **Demo live (GitHub Pages):** https://elioabbate1027.github.io/sito-portfolio-personale/
+
+## Caratteristiche principali
+- **Pensato per candidati e freelance:** badge disponibilità, link rapidi a GitHub/LinkedIn/CV, **progetti filtrabili per categoria** con tag tecnologici e modale dettaglio (*Problema, Soluzione, Risultato*), competenze raggruppate e timeline esperienze.
+- **Zero dipendenze / zero tracker:** 100% file statici, font locali in [`font/`](font/), nessun cookie di profilazione.
+- **Selettore Tema demo (`tema-demo.js`):** 4 palette WCAG AA e 3 stili tipografici con pulsante *"Copia CSS :root"* (disattivabile con `demoTema: false` in [`dati.js`](dati.js)).
+- **Pannello Accessibilità locale (`accessibilita.js`):** dimensione testo, alto contrasto, riduci animazioni, evidenzia link (disattivabile con `accessibilitaWidget: false`).
+- **Immagini ottimizzate:** inserisci gli screenshot dei tuoi progetti in [`img/`](img/) ed esegui `python3 scripts/ottimizza_foto.py`.
+
+## Come usarlo con l'AI
+1. Clona il repository:
+   ```bash
+   git clone https://github.com/elioabbate1027/sito-portfolio-personale.git
+   cd sito-portfolio-personale
+   ```
+2. Apri la cartella con la tua AI preferita e chiedi:
+   > *"Leggi `PROMPT.md` e crea il mio portfolio personale."*
+
+## Anteprima locale
+```bash
+python3 -m http.server 8000
+```
+
+## Licenza
+Distribuito con licenza [MIT](LICENSE).

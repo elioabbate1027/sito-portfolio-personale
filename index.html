@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marco Neri | Portfolio Personale Demo</title>
+<meta name="description" content="Template statico open source per portfolio personale (developer, sistemisti, designer, freelance): progetti filtrabili, competenze, percorso ed export CV.">
+<meta name="theme-color" content="#0f3d4c">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preload" href="font/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<a class="skip" href="#progetti">Salta al contenuto</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Marco Neri, torna all'inizio">
+    <img class="brand__logo" src="img/logo-light.svg" alt="" width="40" height="40">
+    <span class="brand__text">
+      <span class="brand__kicker">Systems &amp; Automation</span>
+      <span class="brand__name">Marco Neri</span>
+    </span>
+  </a>
+  <nav class="site-nav" aria-label="Principale">
+    <a href="#progetti">Progetti</a>
+    <a href="#percorso">Competenze</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+  <a class="header-cta" href="#contatti">Contattami</a>
+  <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#progetti">Progetti</a>
+    <a href="#percorso">Competenze</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+  <div class="menu__foot">
+    <p>Parma / Remoto</p>
+    <p><a href="mailto:marco.neri@esempio-portfolio.it">marco.neri@esempio-portfolio.it</a></p>
+  </div>
+</div>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__inner">
+        <span class="avail-badge">Disponibile per nuove opportunità e collaborazioni</span>
+        <h1 class="hero__title" id="hero-title">Ciao, sono Marco Neri. Progetto sistemi affidabili e automazioni pratiche.</h1>
+        <p class="hero__lead">Mi occupo di infrastruttura IT, automazione e interfacce web essenziali. Qui trovi una selezione di progetti reali, il mio stack tecnico e il mio percorso.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contatti">Scrivimi</a>
+          <a class="btn btn--outline" href="#progetti">Esplora i progetti</a>
+        </div>
+        <div class="hero__links">
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#contatti">Richiedi CV (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="progetti" aria-labelledby="progetti-title">
+    <div class="wrap">
+      <div class="cases-head">
+        <div>
+          <p class="eyebrow">Lavori Selezionati</p>
+          <h2 class="section-title" id="progetti-title">Progetti</h2>
+        </div>
+        <div class="filters" id="filtri-progetti" role="group" aria-label="Filtra progetti per categoria"></div>
+      </div>
+      <div class="proj-grid" id="griglia-progetti"></div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="percorso" aria-labelledby="percorso-title">
+    <div class="wrap">
+      <p class="eyebrow">Profilo Tecnico</p>
+      <h2 class="section-title" id="percorso-title">Competenze e percorso</h2>
+      <div class="profile-grid">
+        <div class="skills-col" id="lista-competenze"></div>
+        <div class="timeline" id="timeline-percorso"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contatti" aria-labelledby="contatti-title">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow" style="color:var(--blush)">Contatto Diretto</p>
+          <h2 class="section-title" id="contatti-title">Parliamo del prossimo progetto</h2>
+          <p>Se cerchi una figura tecnica per il tuo team o vuoi collaborare su un progetto infrastrutturale o web, scrivimi direttamente.</p>
+          <p class="contact-box__meta">Base: Parma · Disponibile anche da remoto</p>
+        </div>
+        <div class="contact-box__actions">
+          <a class="btn btn--light" href="mailto:marco.neri@esempio-portfolio.it?subject=Contatto%20dal%20portfolio">marco.neri@esempio-portfolio.it</a>
+          <a class="btn btn--outline" style="color:var(--cream);border-color:var(--blush)" href="https://www.linkedin.com/" target="_blank" rel="noopener">Profilo LinkedIn</a>
+          <a class="btn btn--outline" style="color:var(--cream);border-color:var(--blush)" href="https://github.com/" target="_blank" rel="noopener">Profilo GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <img src="img/logo-light.svg" alt="Logo Marco Neri" width="40" height="40" loading="lazy">
+      <span>© Marco Neri — Portfolio Personale Demo Open Source</span>
+    </div>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+  </div>
+</footer>
+
+<div class="proj-modal" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="proj-title">
+  <div class="proj-modal__backdrop"></div>
+  <div class="proj-modal__dialog">
+    <div class="proj-modal__head">
+      <div>
+        <span class="eyebrow" data-proj-meta></span>
+        <h2 class="section-title" id="proj-title" data-proj-title></h2>
+      </div>
+      <button type="button" class="proj-modal__close" data-proj-close aria-label="Chiudi dettaglio progetto">&times;</button>
+    </div>
+    <img class="proj-modal__img" data-proj-img alt="" width="800" height="500">
+    <div class="proj-modal__details">
+      <div><strong>Problema</strong><p data-proj-problem></p></div>
+      <div><strong>Soluzione</strong><p data-proj-solution></p></div>
+      <div><strong>Risultato</strong><p data-proj-result></p></div>
+    </div>
+    <a class="btn btn--primary" href="https://github.com/" target="_blank" rel="noopener" data-proj-repo>Vedi codice su GitHub</a>
+  </div>
+</div>
+
+<script src="dati.js"></script>
+<script src="tema-demo.js"></script>
+<script src="accessibilita.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
