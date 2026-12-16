@@ -26,6 +26,16 @@ Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **portf
 python3 -m http.server 8000
 ```
 
+## Cosa sostituire prima di pubblicare
+- [ ] **`dati.js`**: nome, ruolo, disponibilità, città, email e link social. Compaiono in tutte le pagine da soli, grazie a [`compila.js`](compila.js).
+- [ ] **`img/`**: sostituisci i segnaposto `.svg` con gli screenshot dei tuoi progetti (max ~1600 px) e lancia `python3 scripts/ottimizza_foto.py`.
+- [ ] **CV e profili**: in `dati.js`, campi `cvHref`, `githubHref`, `linkedinHref` (oggi puntano a indirizzi generici).
+- [ ] **`<title>`, meta description, canonical e `og:url`**: in `index.html` e `privacy.html`, cerca `esempio` e `elioabbate1027.github.io`.
+- [ ] **`privacy.html`**: titolare del trattamento e riferimenti reali.
+- [ ] **Pannelli demo**: metti `demoTema: false` e `accessibilitaWidget: false` in `dati.js` se non li vuoi sul sito pubblicato.
+- [ ] **File non necessari**: puoi cancellare `PROMPT.md`, `CLAUDE.md` e `AGENTS.md`.
+- [ ] **GitHub Pages**: repo → *Settings* → *Pages* → *Deploy from a branch* → `main` e cartella `/ (root)`.
+
 ## Licenza
 Distribuito con licenza [MIT](LICENSE) per il codice.
 I font in [`font/`](font/) sono di terze parti e usano la SIL Open Font License 1.1:
