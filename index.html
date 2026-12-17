@@ -13,9 +13,20 @@
 <meta property="og:title" content="Marco Neri | Portfolio Personale Demo">
 <meta property="og:description" content="Template statico open source per portfolio personale (developer, sistemisti, designer, freelance): progetti filtrabili, competenze, percorso e link al CV.">
 <meta property="og:url" content="https://elioabbate1027.github.io/sito-portfolio-personale/">
-<meta name="twitter:card" content="summary">
+<!-- Immagine di anteprima per le condivisioni (WhatsApp, LinkedIn, Facebook) -->
+<meta property="og:image" content="https://elioabbate1027.github.io/sito-portfolio-personale/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Marco Neri, portfolio personale">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Dati strutturati per Google: aggiorna questi valori insieme a dati.js -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Marco Neri","jobTitle":"Systems & Automation Specialist","url":"https://elioabbate1027.github.io/sito-portfolio-personale/","email":"marco.neri@esempio-portfolio.it","address":{"@type":"PostalAddress","addressLocality":"Parma","addressCountry":"IT"},"sameAs":["https://github.com/","https://www.linkedin.com/"]}
+</script>
 <meta name="theme-color" content="#0f3d4c">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="font/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="stile.css">
 </head>
@@ -111,6 +122,7 @@
           <a class="btn btn--light" href="mailto:marco.neri@esempio-portfolio.it?subject=Contatto%20dal%20portfolio">marco.neri@esempio-portfolio.it</a>
           <a class="btn btn--outline" href="https://www.linkedin.com/" target="_blank" rel="noopener">Profilo LinkedIn</a>
           <a class="btn btn--outline" href="https://github.com/" target="_blank" rel="noopener">Profilo GitHub</a>
+          <button class="btn btn--outline" type="button" data-condividi>Condividi la pagina</button>
         </div>
       </div>
     </div>

@@ -8,6 +8,8 @@ Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **portf
 - **Pensato per candidati e freelance:** badge disponibilità, link rapidi a GitHub/LinkedIn/CV, **progetti filtrabili per categoria** con tag tecnologici e modale dettaglio (*Problema, Soluzione, Risultato*), competenze raggruppate e timeline esperienze.
 - **Zero dipendenze / zero tracker:** 100% file statici, font locali in [`font/`](font/), nessun cookie di profilazione.
 - **Un solo posto per nome e contatti (`compila.js`):** i valori in [`dati.js`](dati.js) — nome, ruolo, email, città — sono riportati in tutte le pagine da [`compila.js`](compila.js): non serve ricopiarli nell'HTML.
+- **Palette scura, stampa e condivisione:** nel pannello *Tema demo* c'è anche una palette notte con contrasti verificati; `@media print` fa uscire la pagina in bianco e nero senza menu e pannelli; il pulsante *Condividi* usa la condivisione nativa del telefono.
+- **Intervista AI aggiornata:** [`PROMPT.md`](PROMPT.md), [`CLAUDE.md`](CLAUDE.md) e [`AGENTS.md`](AGENTS.md) guidano l'assistente sulle domande da fare (dati, link CV e social, dominio di pubblicazione, immagini) e su cosa aggiornare, dati strutturati e anteprima delle condivisioni compresi. Per le immagini ti indirizza alla pagina `strumenti/anteprima.html`, che le crea con un pulsante.
 - **Selettore Tema demo (`tema-demo.js`):** 4 palette WCAG AA e 3 stili tipografici con pulsante *"Copia CSS :root"* (disattivabile con `demoTema: false` in [`dati.js`](dati.js)).
 - **Pannello Accessibilità locale (`accessibilita.js`):** dimensione testo, alto contrasto, riduci animazioni, evidenzia link (disattivabile con `accessibilitaWidget: false`).
 - **Immagini ottimizzate:** inserisci gli screenshot dei tuoi progetti in [`img/`](img/) ed esegui `python3 scripts/ottimizza_foto.py`.
@@ -29,6 +31,7 @@ python3 -m http.server 8000
 ## Cosa sostituire prima di pubblicare
 - [ ] **`dati.js`**: nome, ruolo, disponibilità, città, email e link social. Compaiono in tutte le pagine da soli, grazie a [`compila.js`](compila.js).
 - [ ] **`img/`**: sostituisci i segnaposto `.svg` con gli screenshot dei tuoi progetti (max ~1600 px) e lancia `python3 scripts/ottimizza_foto.py`.
+- [ ] **Anteprima e icone:** apri [`strumenti/anteprima.html`](strumenti/anteprima.html) nel browser (doppio clic sul file), premi *Scarica* e metti i file che ottieni al posto di `og.png` e di `img/icon-*.png`: la pagina spiega ogni passaggio. Prima di pubblicare puoi anche cancellare la cartella `strumenti/`.
 - [ ] **CV e profili**: in `dati.js`, campi `cvHref`, `githubHref`, `linkedinHref` (oggi puntano a indirizzi generici).
 - [ ] **`<title>`, meta description, canonical e `og:url`**: in `index.html` e `privacy.html`, cerca `esempio` e `elioabbate1027.github.io`.
 - [ ] **`privacy.html`**: titolare del trattamento e riferimenti reali.
