@@ -17,6 +17,7 @@ Segui [PROMPT.md](PROMPT.md): prima l'intervista (dati, link CV/social, dominio,
 - `tema-demo.js`: 4 palette + la scura *Notte Petrolio*, 3 stili font (attivo solo con `ATTIVITA.demoTema === true`).
 - `accessibilita.js`: pannello locale accessibilità (testo, contrasto, riduci animazioni, evidenzia link; zero tracker).
 - `stile.css`: design system a variabili in `:root`, font locali in `font/`, foglio di stampa `@media print` in fondo (utile per stampare il CV).
+- Forma degli angoli: `--shape-k` moltiplica i raggi (1 = com'è ora), `--shape-pill` vale per i pulsanti; il pannello *Tema demo* ha la voce *Forma*.
 - `site.webmanifest` + `img/icon-*.png` + `og.png`: icona su telefono e anteprima nelle condivisioni.
 - `strumenti/anteprima.html`: pagina di servizio, non fa parte del sito. Genera `og.png` e le icone dal nome e dai colori reali, con pulsanti di scaricamento. Per le immagini rimanda sempre l'utente qui: non chiedergli comandi, programmi o immagini già pronte.
 - `scripts/ottimizza_foto.py`: ridimensiona screenshot e immagini in `img/` (sovrascrive: fare una copia prima).

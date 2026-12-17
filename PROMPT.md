@@ -21,6 +21,7 @@ Chiedi in modo ordinato:
 8. **Immagini:** ha un'immagine 1200×630 per le anteprime di condivisione e un logo quadrato per le icone? Se no, lascia quelle del demo e sostituiscile dopo.
 9. **Widget Accessibilità:** mantenere `accessibilitaWidget: true` o disattivarlo?
 10. **Privacy:** nome del titolare del trattamento e riferimenti da mettere in `privacy.html`.
+11. **Forma degli angoli:** preferisce gli angoli **morbidi** (com'è ora, molto arrotondati), **netti** (appena smussati) o **squadrati** (spigoli vivi)?
 
 ### Fase 2 — File da aggiornare (in quest'ordine)
 1. **`dati.js`** — unica fonte dei dati personali:
@@ -30,6 +31,7 @@ Chiedi in modo ordinato:
    - **Regola importante:** nome, ruolo, email e città sono ripetuti anche nell'HTML come testo di riserva, e `compila.js` li riallinea da `dati.js` a ogni caricamento. Quindi cambiali **qui**. Se vuoi che siano corretti anche senza JavaScript e per i motori di ricerca, aggiorna gli stessi testi nell'HTML: in quel caso la voce corrispondente in `COPPIE` (`compila.js`) non trova più nulla ed è innocua, puoi lasciarla o togliere la riga.
 2. **`stile.css`** — palette e font:
    - Aggiorna le variabili in `:root`. Se cambi i colori mantieni coerenti anche `--on-dark` (testo sui pannelli scuri), `--surface-strong` (footer e avviso) e `--chip-bg` (pillole chiare su fondo scuro).
+   - **Forma degli angoli:** i raggi sono `calc(<n>px * var(--shape-k))` e i pulsanti usano `--shape-pill`. Per la forma predefinita imposta in `:root` `--shape-k: 1` (morbida), `0.32` (netta) o `0` (squadrata), con `--shape-pill: 999px` / `10px` / `3px`.
    - Contrasti minimi: **4.5:1** per il testo, **3:1** per l'outline del focus.
    - In fondo c'è il blocco `@media print` che nasconde menu, pannelli e colori: comodo per stampare il CV dal sito.
 3. **`index.html`, `privacy.html`, `404.html`**:
