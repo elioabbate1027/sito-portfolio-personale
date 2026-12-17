@@ -10,7 +10,7 @@ Template statico open source (HTML, CSS, JavaScript vanilla) pensato per **portf
 - **Un solo posto per nome e contatti (`compila.js`):** i valori in [`dati.js`](dati.js) — nome, ruolo, email, città — sono riportati in tutte le pagine da [`compila.js`](compila.js): non serve ricopiarli nell'HTML.
 - **Palette scura, stampa e condivisione:** nel pannello *Tema demo* c'è anche una palette notte con contrasti verificati; `@media print` fa uscire la pagina in bianco e nero senza menu e pannelli; il pulsante *Condividi* usa la condivisione nativa del telefono.
 - **Intervista AI aggiornata:** [`PROMPT.md`](PROMPT.md), [`CLAUDE.md`](CLAUDE.md) e [`AGENTS.md`](AGENTS.md) guidano l'assistente sulle domande da fare (dati, link CV e social, dominio di pubblicazione, immagini) e su cosa aggiornare, dati strutturati e anteprima delle condivisioni compresi. Per le immagini ti indirizza alla pagina `strumenti/anteprima.html`, che le crea con un pulsante.
-- **Selettore Tema demo (`tema-demo.js`):** 4 palette WCAG AA e 3 stili tipografici con pulsante *"Copia CSS :root"* (disattivabile con `demoTema: false` in [`dati.js`](dati.js)).
+- **Selettore Tema demo (`tema-demo.js`):** 4 palette WCAG AA, 3 stili tipografici e 3 forme degli angoli con pulsante *"Copia CSS :root"* (disattivabile con `demoTema: false` in [`dati.js`](dati.js)).
 - **Pannello Accessibilità locale (`accessibilita.js`):** dimensione testo, alto contrasto, riduci animazioni, evidenzia link (disattivabile con `accessibilitaWidget: false`).
 - **Immagini ottimizzate:** inserisci gli screenshot dei tuoi progetti in [`img/`](img/) ed esegui `python3 scripts/ottimizza_foto.py`.
 

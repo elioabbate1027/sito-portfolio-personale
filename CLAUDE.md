@@ -14,7 +14,7 @@ Segui [PROMPT.md](PROMPT.md): prima l'intervista (dati, link CV/social, dominio,
 - `dati.js`: `ATTIVITA` (`ruolo`, `disponibilita`, `citta`, `githubHref`, `linkedinHref`, `cvHref`), `PROGETTI` (con `tag`, `repoUrl`, `problema`, `soluzione`, `risultato`), `COMPETENZE`, `PERCORSO`, flag `demoTema` e `accessibilitaWidget`.
 - `app.js`: rendering progetti con filtri per categoria, modale dettaglio (`#project-modal`), competenze, timeline del percorso, menu mobile (con `inert` sul contenuto sotto).
 - `compila.js`: riallinea nome e contatti su tutte le pagine, aggiorna i dati strutturati se restano JSON validi, fa funzionare il pulsante *Condividi* e l'eventuale pulsante WhatsApp (`[data-whatsapp]`, spento se `whatsappHref` è vuoto).
-- `tema-demo.js`: 4 palette + la scura *Notte Petrolio*, 3 stili font (attivo solo con `ATTIVITA.demoTema === true`).
+- `tema-demo.js`: 4 palette + la scura *Notte Petrolio*, 3 stili font e 3 forme degli angoli (attivo solo con `ATTIVITA.demoTema === true`).
 - `accessibilita.js`: pannello locale accessibilità (testo, contrasto, riduci animazioni, evidenzia link; zero tracker).
 - `stile.css`: design system a variabili in `:root`, font locali in `font/`, foglio di stampa `@media print` in fondo (utile per stampare il CV).
 - Forma degli angoli: `--shape-k` moltiplica i raggi (1 = com'è ora), `--shape-pill` vale per i pulsanti; il pannello *Tema demo* ha la voce *Forma*.
