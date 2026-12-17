@@ -30,8 +30,6 @@
     ["https://www.linkedin.com/", ATTIVITA.linkedinHref],
   ].filter(function (coppia) { return coppia[0] && coppia[1] && coppia[0] !== coppia[1]; });
 
-  if (!COPPIE.length) return;
-
   const ATTRIBUTI = ["href", "alt", "aria-label", "title", "content", "placeholder"];
 
   function cambia(testo) {
@@ -71,14 +69,22 @@
       });
     });
 
-    /* Dati strutturati per Google: li aggiorno solo se restano JSON validi */
+    /* Dati strutturati per Google: aggiorno i campi per nome, non per sostituzione
+       di testo, così un ruolo che contiene un'altra parola non si duplica. */
     document.querySelectorAll('script[type="application/ld+json"]').forEach(function (blocco) {
-      const nuovo = nuovoValore(blocco.textContent);
-      if (nuovo === null) return;
-      try {
-        JSON.parse(nuovo);
-        blocco.textContent = nuovo;
-      } catch (_) {}
+      let dati;
+      try { dati = JSON.parse(blocco.textContent); } catch (_) { return; }
+      if (ATTIVITA.nome) dati.name = ATTIVITA.nome;
+      if (ATTIVITA.ruolo) dati.jobTitle = ATTIVITA.ruolo;
+      if (ATTIVITA.email) dati.email = ATTIVITA.email;
+      if (Array.isArray(dati.sameAs)) {
+        dati.sameAs = dati.sameAs.map(function (u) {
+          if (u === "https://github.com/") return ATTIVITA.githubHref;
+          if (u === "https://www.linkedin.com/") return ATTIVITA.linkedinHref;
+          return u;
+        }).filter(Boolean);
+      }
+      blocco.textContent = JSON.stringify(dati);
     });
   }
 
@@ -113,9 +119,18 @@
     }
   }
 
+  /* ---- CV: il pulsante punta a ATTIVITA.cvHref; se è vuoto, sparisce ---- */
+  function avviaCv() {
+    document.querySelectorAll("[data-cv]").forEach(function (link) {
+      if (ATTIVITA.cvHref) link.href = ATTIVITA.cvHref;
+      else link.remove();
+    });
+  }
+
   function avviaExtra() {
     avviaCondividi();
     avviaWhatsapp();
+    avviaCv();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => { avvia(); avviaExtra(); });
